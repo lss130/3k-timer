@@ -1,6 +1,6 @@
 # 3K Timer V9
 
-A native macOS menu bar timer for 1-minute and 3-minute chart candles.
+A native macOS menu bar candle timer. 1-minute and 3-minute are the default presets; both candle periods can be customized independently.
 
 ## Requirements
 
@@ -9,7 +9,7 @@ A native macOS menu bar timer for 1-minute and 3-minute chart candles.
 
 ## Install
 
-1. Download **3K-Timer-v9.zip** from the [V9 release](https://github.com/lss130/3k-timer/releases/tag/v9).
+1. Download **3K.Timer.V9.zip** from [3K Timer V9](https://github.com/lss130/3k-timer/releases/download/3k-v9/3K.Timer.V9.zip).
 2. Unzip it.
 3. Open the `3K` folder and double-click `install.command`.
 4. Follow the prompts. The installer builds and installs `3K.app` in Applications.
