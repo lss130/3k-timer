@@ -2,6 +2,13 @@
 
 A native macOS menu bar candle timer. 1-minute and 3-minute are the default presets; both candle periods can be customized independently.
 
+## Preview
+
+<p align="center">
+  <img src="./preview-1.png" width="45%" />
+  <img src="./preview2.png" width="45%" />
+</p>
+
 ## Requirements
 
 - macOS 13 or later
